@@ -39,4 +39,4 @@ We reused validation images, could not verify patient independence and had no no
 
 Princess Marie Berberabe Melo, Francis Jesmar P. Montalbo, Kimberly I. Marasigan, Lovely Rose Tipan Hernandez, and Alexander A. Hernandez. *Low Fine-Scale Confidence Does Not Mean YOLO Missed a Thyroid Nodule on Ultrasound.* ISCAIE 2027. Accepted.
 
-[BibTeX](CITATION.bib) · [Citation File Format](CITATION.cff)
+[BibTeX](CITATION.bib) · [Citation File Format](CITATION.cff) · [Share graphic (PNG)](assets/social-preview.png)
