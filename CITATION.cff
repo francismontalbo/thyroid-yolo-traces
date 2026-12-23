@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use these results, please cite the accompanying ISCAIE 2027 paper."
+type: software
+title: "Thyroid YOLO Traces: aggregate results and reproduction code"
+authors:
+  - family-names: "Melo"
+    given-names: "Princess Marie Berberabe"
+    orcid: "https://orcid.org/0009-0001-9404-720X"
+  - family-names: "Montalbo"
+    given-names: "Francis Jesmar P."
+    orcid: "https://orcid.org/0000-0002-1493-5080"
+  - family-names: "Marasigan"
+    given-names: "Kimberly I."
+    orcid: "https://orcid.org/0009-0001-2952-9317"
+  - family-names: "Hernandez"
+    given-names: "Lovely Rose Tipan"
+    orcid: "https://orcid.org/0009-0002-8348-5391"
+  - family-names: "Hernandez"
+    given-names: "Alexander A."
+    orcid: "https://orcid.org/0000-0003-4586-2651"
+keywords:
+  - thyroid nodule detection
+  - ultrasound
+  - YOLO11
+  - YOLO26
+  - multi-scale object detection
+  - confidence rescoring
+  - TN5000
+preferred-citation:
+  type: conference-paper
+  title: "Low Fine-Scale Confidence Does Not Mean YOLO Missed a Thyroid Nodule on Ultrasound"
+  authors:
+    - family-names: "Melo"
+      given-names: "Princess Marie Berberabe"
+      orcid: "https://orcid.org/0009-0001-9404-720X"
+    - family-names: "Montalbo"
+      given-names: "Francis Jesmar P."
+      orcid: "https://orcid.org/0000-0002-1493-5080"
+    - family-names: "Marasigan"
+      given-names: "Kimberly I."
+      orcid: "https://orcid.org/0009-0001-2952-9317"
+    - family-names: "Hernandez"
+      given-names: "Lovely Rose Tipan"
+      orcid: "https://orcid.org/0009-0002-8348-5391"
+    - family-names: "Hernandez"
+      given-names: "Alexander A."
+      orcid: "https://orcid.org/0000-0003-4586-2651"
+  collection-title: "17th IEEE Symposium on Computer Applications & Industrial Electronics (ISCAIE)"
+  year: 2027
+  notes: "Accepted for presentation."
